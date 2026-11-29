@@ -135,17 +135,6 @@ footer { margin-top: 48px; color: var(--muted); font-size: 0.82rem; }
   border: 1px solid var(--rule);
   background: var(--warm);
 }
-.hero-art::before, .hero-art::after {
-  content: "";
-  position: absolute;
-  z-index: -1;
-  width: 79%;
-  aspect-ratio: 1;
-  border: 1px solid var(--accent);
-  border-radius: 50%;
-  opacity: 0.32;
-}
-.hero-art::after { width: 108%; opacity: 0.18; }
 .phone-screen {
   display: block;
   width: min(100%, 14rem);
@@ -206,8 +195,6 @@ footer { margin-top: 48px; color: var(--muted); font-size: 0.82rem; }
 
 @media (max-width: 50rem) {
   .home .hero { grid-template-columns: 1fr; }
-  .hero-art::before { width: 18rem; }
-  .hero-art::after { width: 24rem; }
   .feature-list { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 16px; }
   .example-grid { grid-template-columns: 1fr; }
 }
