@@ -6,7 +6,7 @@ GitHub Pages で公開する静的サイトです。トップページ（`/`）�
 
 次の箇所を更新します。
 
-- GitHub Pages の設定にあるカスタムドメイン（このリポジトリに CNAME ファイルは無い）
+- `CNAME` のホスト名と、GitHub Pages の設定にあるカスタムドメイン
 - `index.html` の canonical、`og:url`、`og:image`
 - `terms/index.html` と `privacy/index.html` の canonical
 - `sitemap.xml` の3ページの URL
