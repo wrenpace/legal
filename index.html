@@ -3,61 +3,276 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Wrenpace — 目標を、今日の一歩に</title>
-<meta name="description" content="Wrenpaceは、大きな目標を今日取り組める一歩に整理するiPhoneアプリです。">
+<title>Wrenpace公式サイト｜目標の計画と今日やることを整理するiPhoneアプリ</title>
+<meta name="description" content="Wrenpaceは、目標をフェーズごとの計画に分け、今日やることを用意するiPhoneアプリです。使い方の例、無料で使える範囲、料金、AIとの接続方法を紹介します。">
+<link rel="canonical" href="https://wrenpace.sakemin.com/">
+<meta property="og:title" content="Wrenpace｜今日の一歩が、ゴールにつながる。">
+<meta property="og:description" content="目標を道筋に分けて、毎朝その日にやることを用意します。予定どおりにいかなくても、一緒に組み直します。">
+<meta property="og:url" content="https://wrenpace.sakemin.com/">
+<meta property="og:image" content="https://wrenpace.sakemin.com/assets/wrenpace-og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Wrenpace。今日の一歩が、ゴールにつながる。崩れても、また戻れる。">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/wrenpace-icon.png" type="image/png">
 <link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Wrenpace",
+  "operatingSystem": "iOS",
+  "applicationCategory": "ProductivityApplication",
+  "url": "https://apps.apple.com/jp/app/wrenpace/id6824926927",
+  "installUrl": "https://apps.apple.com/jp/app/wrenpace/id6824926927",
+  "offers": [
+    {
+      "@type": "Offer",
+      "name": "月払い",
+      "url": "https://apps.apple.com/jp/app/wrenpace/id6824926927",
+      "price": 980,
+      "priceCurrency": "JPY",
+      "priceSpecification": {
+        "@type": "UnitPriceSpecification",
+        "price": 980,
+        "priceCurrency": "JPY",
+        "billingDuration": "P1M"
+      }
+    },
+    {
+      "@type": "Offer",
+      "name": "年払い",
+      "url": "https://apps.apple.com/jp/app/wrenpace/id6824926927",
+      "price": 9800,
+      "priceCurrency": "JPY",
+      "priceSpecification": {
+        "@type": "UnitPriceSpecification",
+        "price": 9800,
+        "priceCurrency": "JPY",
+        "billingDuration": "P1Y"
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "無料で使える範囲は？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "最初の目標を登録してから14日間は、計画づくりやAIコーチとのやりとりを無料で試せます。無料期間が終わっても、計画と記録は引き続き読めます。AIを使う機能を続けるには有料プランが必要です。日本では月払いが980円、年払いが9,800円です。購入時はApp Storeに表示される価格を確認してください。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "データはどこに保存されますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "目標や計画などのデータと、目標に添えた写真は、韓国（ソウル）のSupabaseに保存します。サーバーの実行や動作の記録にはGoogle Cloud（日本・東京ほか）を使っています。詳しくはプライバシーポリシーをご覧ください。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "ChatGPTやClaudeとどうつなぎますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "ChatGPTやClaudeから、Wrenpaceの目標や今日やることを確認できるようにするには、MCPで接続します。ChatGPTではカスタムMCPサーバーを追加し、認証にOAuthを選びます。Claudeではカスタムコネクタを追加し、認証に「Sign in now」または「Sign in when needed」、OAuthクライアントに「Register automatically」を選びます。どちらも接続先はhttps://api.wrenpace.sakemin.com/mcpです。 追加したら接続を開始します。iPhoneのWrenpaceで［設定］→［AIとの接続］→［接続コードを出す］を開き、8桁のコードを自分で開いたブラウザの接続画面に入力して［接続を許可］を押します。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "サブスクリプションを解約したい",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "iPhoneの設定アプリで［自分の名前（Appleアカウント）］→［サブスクリプション］→［Wrenpace］を開き、［サブスクリプションをキャンセルする］を選んでください。Wrenpaceの［設定］→［サブスクリプションを管理］からも開けます。期間が終わる24時間前までに解約すると、次の期間は請求されません。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "返金してほしい",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "購入はAppleが処理しています。返金はAppleに申請してください（reportaproblem.apple.com）。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "機種変更後に有料プランが使えない",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Wrenpaceの［設定］にあるプランの欄、またはプランの画面で［購入を復元］を押してください。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "アカウントを削除したい",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Wrenpaceの［設定］→［アカウントを削除］から削除できます。消える情報はプライバシーポリシーに書いています。アカウントを削除してもサブスクリプションは止まらないので、先に解約してください。"
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
-<div class="page">
+<div class="page home">
   <header class="masthead">
-    <a class="brand" href="./">Wrenpace</a>
-    <nav aria-label="ページ">
-      <a href="./" aria-current="page">サポート</a>
-      <a href="terms/">利用規約</a>
-      <a href="privacy/">プライバシーポリシー</a>
+    <a class="brand" href="./" aria-current="page">Wrenpace</a>
+    <nav aria-label="ページ内メニュー">
+      <a href="#features">できること</a>
+      <a href="#examples">使い方の例</a>
+      <a href="#faq">FAQ</a>
+      <a href="#support">サポート</a>
     </nav>
   </header>
 
   <main>
     <section class="hero" aria-labelledby="hero-title">
-      <p class="eyebrow">iPhoneアプリ</p>
-      <h1 id="hero-title">目標を、<br>今日の一歩に。</h1>
-      <p class="hero-copy">Wrenpaceは、大きな目標を整理し、今日取り組める一歩に分けて進めるためのアプリです。</p>
-      <a class="app-store-link" href="https://apps.apple.com/jp/app/wrenpace/id6824926927" aria-label="App StoreでWrenpaceを見る">
-        <span class="app-store-link__label">App Storeで見る</span>
-        <span aria-hidden="true">↗</span>
-      </a>
+      <div class="hero-content">
+        <p class="eyebrow">目標と今日やることを整理するiPhoneアプリ</p>
+        <h1 id="hero-title"><span>今日の一歩が、</span><span>ゴールにつながる。</span><span>崩れても、また戻れる。</span></h1>
+        <p class="hero-copy">目標を道筋に分けて、毎朝その日にやることを用意します。予定どおりにいかなくても、一緒に組み直します。</p>
+        <a class="app-store-link" href="https://apps.apple.com/jp/app/wrenpace/id6824926927" aria-label="App StoreでWrenpaceを見る">
+          <span>App Storeで見る</span>
+          <span aria-hidden="true">↗</span>
+        </a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <img src="assets/wrenpace-icon.png" width="384" height="384" alt="">
+      </div>
     </section>
 
-    <section class="support-area" aria-labelledby="support-title">
-      <h2 class="support-title" id="support-title">Wrenpace サポート</h2>
+    <section class="home-section" id="features" aria-labelledby="features-title">
+      <h2 id="features-title">できること</h2>
+      <p class="section-intro">頑張っているのに、ゴールに近づいている実感がない。最初の数日で手が止まってしまう。そんなときに、どこに向かって何をするかを整理できます。</p>
+      <div class="feature-list">
+        <div>
+          <h3>目標から計画を作る</h3>
+          <p>達成したいことを入力すると、AIが期限つきのフェーズと、各フェーズでやることを提案します。</p>
+        </div>
+        <div>
+          <h3>今日やることがわかる</h3>
+          <p>計画の中から今日取り組むことを確認し、終えたものにチェックを付けられます。</p>
+        </div>
+        <div>
+          <h3>予定がずれたら組み直す</h3>
+          <p>進め方に迷ったらAIコーチに相談できます。今の状況に合わせて、計画を見直せます。</p>
+        </div>
+      </div>
+    </section>
 
+    <section class="home-section" id="examples" aria-labelledby="examples-title">
+      <h2 id="examples-title">使い方の例</h2>
+      <p class="section-intro">目標を立ててから、今日やることに落とし込むまでの架空の例です。</p>
+      <div class="example-grid">
+        <article class="example-card">
+          <h3>資格の勉強</h3>
+          <dl>
+            <dt>目標</dt>
+            <dd>3か月後の簿記3級に合格する</dd>
+            <dt>計画</dt>
+            <dd><ol><li>仕訳の基本を覚える</li><li>分野別の問題を解く</li><li>模擬試験で苦手を復習する</li></ol></dd>
+            <dt>今日やること</dt>
+            <dd><ul><li>仕訳の例題を5問解く</li><li>間違えた問題の理由を1行書く</li></ul></dd>
+          </dl>
+        </article>
+        <article class="example-card">
+          <h3>転職活動</h3>
+          <dl>
+            <dt>目標</dt>
+            <dd>2か月以内に希望する職種の面接を受ける</dd>
+            <dt>計画</dt>
+            <dd><ol><li>経験と希望条件を整理する</li><li>書類を作って応募する</li><li>面接の準備をする</li></ol></dd>
+            <dt>今日やること</dt>
+            <dd><ul><li>これまでの仕事の成果を3つ書く</li><li>求人を2件読み、必要な経験を控える</li></ul></dd>
+          </dl>
+        </article>
+        <article class="example-card">
+          <h3>副業の立ち上げ</h3>
+          <dl>
+            <dt>目標</dt>
+            <dd>6週間でデザインの仕事を1件受注する</dd>
+            <dt>計画</dt>
+            <dd><ol><li>引き受ける仕事と料金を決める</li><li>見本と依頼ページを作る</li><li>募集を公開し、依頼に対応する</li></ol></dd>
+            <dt>今日やること</dt>
+            <dd><ul><li>見本にする制作物を2点選ぶ</li><li>依頼ページの紹介文を下書きする</li></ul></dd>
+          </dl>
+        </article>
+      </div>
+    </section>
+
+    <section class="home-section support-area" id="support" aria-labelledby="support-title">
+      <h2 id="support-title">Wrenpaceサポート</h2>
       <div class="cards">
-        <a class="card" href="terms/"><strong>利用規約</strong></a>
-        <a class="card" href="privacy/"><strong>プライバシーポリシー</strong></a>
+        <a class="card" href="terms/">利用規約</a>
+        <a class="card" href="privacy/">プライバシーポリシー</a>
       </div>
 
-      <section>
-        <h3>お問い合わせ</h3>
-        <p>不具合やご意見、個人情報の開示や削除のご依頼は、次のアドレスへメールを送ってください。返信まで数日かかることがあります。</p>
-        <p><a href="mailto:sakemi.engineer@sakemin.com">sakemi.engineer@sakemin.com</a></p>
+      <section class="faq" id="faq" aria-labelledby="faq-title">
+        <h3 id="faq-title">よくあるご質問</h3>
+        <div class="faq-item">
+          <h4>無料で使える範囲は？</h4>
+          <div>
+            <p>最初の目標を登録してから14日間は、計画づくりやAIコーチとのやりとりを無料で試せます。無料期間が終わっても、計画と記録は引き続き読めます。</p>
+            <p>AIを使う機能を続けるには有料プランが必要です。日本では月払いが980円、年払いが9,800円です。購入時はApp Storeに表示される価格を確認してください。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <h4>データはどこに保存されますか？</h4>
+          <div>
+            <p>目標や計画などのデータと、目標に添えた写真は、韓国（ソウル）のSupabaseに保存します。サーバーの実行や動作の記録にはGoogle Cloud（日本・東京ほか）を使っています。詳しくは<a href="privacy/">プライバシーポリシー</a>をご覧ください。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <h4>ChatGPTやClaudeとどうつなぎますか？</h4>
+          <div>
+            <p>ChatGPTやClaudeから、Wrenpaceの目標や今日やることを確認できるようにするには、MCPで接続します。</p>
+            <p><a href="https://chatgpt.com/plugins">ChatGPT</a>ではカスタムMCPサーバーを追加し、認証にOAuthを選びます。<a href="https://claude.ai/customize/connectors">Claude</a>ではカスタムコネクタを追加し、認証に「Sign in now」または「Sign in when needed」、OAuthクライアントに「Register automatically」を選びます。どちらも接続先は<code>https://api.wrenpace.sakemin.com/mcp</code>です。</p>
+            <p>追加したら接続を開始します。iPhoneのWrenpaceで［設定］→［AIとの接続］→［接続コードを出す］を開き、8桁のコードを自分で開いたブラウザの接続画面に入力して［接続を許可］を押します。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <h4>サブスクリプションを解約したい</h4>
+          <div>
+            <p>iPhoneの設定アプリで［自分の名前（Appleアカウント）］→［サブスクリプション］→［Wrenpace］を開き、［サブスクリプションをキャンセルする］を選んでください。Wrenpaceの［設定］→［サブスクリプションを管理］からも開けます。期間が終わる24時間前までに解約すると、次の期間は請求されません。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <h4>返金してほしい</h4>
+          <div>
+            <p>購入はAppleが処理しています。返金はAppleに申請してください（<a href="https://reportaproblem.apple.com/">reportaproblem.apple.com</a>）。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <h4>機種変更後に有料プランが使えない</h4>
+          <div>
+            <p>Wrenpaceの［設定］にあるプランの欄、またはプランの画面で［購入を復元］を押してください。</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <h4>アカウントを削除したい</h4>
+          <div>
+            <p>Wrenpaceの［設定］→［アカウントを削除］から削除できます。消える情報は<a href="privacy/#delete">プライバシーポリシー</a>に書いています。アカウントを削除してもサブスクリプションは止まらないので、先に解約してください。</p>
+          </div>
+        </div>
       </section>
 
-      <section>
-        <h3>よくあるご質問</h3>
-      <p><strong>サブスクリプションを解約したい</strong><br>
-      iPhone の設定アプリで［自分の名前（Apple アカウント）］→［サブスクリプション］→［Wrenpace］を開き、［サブスクリプションをキャンセルする］を選んでください。Wrenpace の［設定］→［サブスクリプションを管理］からも開けます。期間が終わる 24 時間前までに解約すると、次の期間は請求されません。</p>
-      <p><strong>返金してほしい</strong><br>
-      購入は Apple が処理しています。返金は Apple に申請してください（<a href="https://reportaproblem.apple.com/">reportaproblem.apple.com</a>）。</p>
-      <p><strong>機種変更後に有料プランが使えない</strong><br>
-      Wrenpace の［設定］にあるプランの欄、またはプランの画面で［購入を復元］を押してください。</p>
-      <p><strong>アカウントを削除したい</strong><br>
-      Wrenpace の［設定］→［アカウントを削除］から削除できます。消える情報は<a href="privacy/#delete">プライバシーポリシー</a>に書いています。アカウントを削除してもサブスクリプションは止まらないので、先に解約してください。</p>
+      <section class="contact" aria-labelledby="contact-title">
+        <h3 id="contact-title">お問い合わせ</h3>
+        <p>不具合やご意見、個人情報の開示や削除のご依頼は、次のアドレスへメールを送ってください。返信まで数日かかることがあります。</p>
+        <p><a href="mailto:sakemi.engineer@sakemin.com">sakemi.engineer@sakemin.com</a></p>
       </section>
     </section>
   </main>
 
-  <footer>© 2026 酒見宙志</footer>
+  <footer>© 2026酒見宙志</footer>
 </div>
 </body>
 </html>
