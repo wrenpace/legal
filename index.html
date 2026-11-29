@@ -66,7 +66,7 @@
       "name": "無料で使える範囲は？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "最初の目標を登録してから14日間は、計画づくりやAIコーチとのやりとりを無料で試せます。無料期間が終わっても、計画と記録は引き続き読めます。AIを使う操作には、月ごとの回数の上限があります。AIを使う機能を続けるには有料プランが必要です。日本では月払いが980円、年払いが9,800円です。購入時はApp Storeに表示される価格を確認してください。"
+        "text": "最初の目標を登録してから14日間は、計画づくりやAIコーチとのやりとりを無料で試せます。無料期間が終わっても、計画と記録は引き続き読めます。AIを使う操作には、月ごとの回数の上限があります。 AIを使う機能を続けるには有料プランが必要です。日本では月払いが980円、年払いが9,800円です。購入時はApp Storeに表示される価格を確認してください。"
       }
     },
     {
@@ -82,7 +82,7 @@
       "name": "ChatGPTやClaudeとどうつなぎますか？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "ChatGPTやClaudeから、Wrenpaceの目標や今日やることを確認できるようにするには、MCPで接続します。ChatGPTではカスタムMCPサーバーを追加し、認証にOAuthを選びます。Claudeではカスタムコネクタを追加し、認証に「Sign in now」または「Sign in when needed」、OAuthクライアントに「Register automatically」を選びます。どちらも接続先はhttps://api.wrenpace.sakemin.com/mcpです。会社や組織のアカウントでは、追加に管理者の権限が要ることがあります。 追加したら接続を開始します。iPhoneのWrenpaceで［設定］→［MCP］→［接続コードを出す］を開き、8桁のコードを自分で開いたブラウザの接続画面に入力して［接続を許可］を押します。"
+        "text": "ChatGPTやClaudeから、Wrenpaceの目標や今日やることを確認できるようにするには、MCPで接続します。 ChatGPTではカスタムMCPサーバーを追加し、認証にOAuthを選びます。Claudeではカスタムコネクタを追加し、認証に「Sign in now」または「Sign in when needed」、OAuthクライアントに「Register automatically」を選びます。どちらも接続先はhttps://api.wrenpace.sakemin.com/mcpです。会社や組織のアカウントでは、追加に管理者の権限が要ることがあります。 追加したら接続を開始します。iPhoneのWrenpaceで［設定］→［MCP］→［接続コードを出す］を開き、8桁のコードを自分で開いたブラウザの接続画面に入力して［接続を許可］を押します。"
       }
     },
     {
@@ -139,32 +139,38 @@
         <p class="eyebrow">目標と今日やることを整理するiPhoneアプリ</p>
         <h1 id="hero-title"><span>今日の一歩が、</span><span>ゴールにつながる。</span><span>崩れても、また戻れる。</span></h1>
         <p class="hero-copy">目標を道筋に分けて、毎朝その日にやることを用意します。予定どおりにいかなくても、一緒に組み直します。</p>
-        <a class="app-store-link" href="https://apps.apple.com/jp/app/wrenpace/id6824926927">
-          <span>App Storeで見る</span>
-          <span aria-hidden="true">↗</span>
-        </a>
+        <a class="app-store-link" href="https://apps.apple.com/jp/app/wrenpace/id6824926927">App Storeで見る</a>
       </div>
-      <div class="hero-art" aria-hidden="true">
-        <img src="assets/wrenpace-icon.png" width="384" height="384" alt="">
-      </div>
+      <figure class="hero-art">
+        <img class="phone-screen" src="assets/screens/today.webp" width="600" height="1305" alt="目標ごとに今日取り組むタスクを確認できる「今日」の画面">
+        <figcaption class="screen-note">開発中の画面です。細かいデザインは変わることがあります。</figcaption>
+      </figure>
     </section>
 
     <section class="home-section" id="features" aria-labelledby="features-title">
       <h2 id="features-title">できること</h2>
-      <p class="section-intro">頑張っているのに、ゴールに近づいている実感がない。最初の数日で手が止まってしまう。そんなときに、どこに向かって何をするかを整理できます。</p>
+      <p class="screen-note">開発中の画面です。細かいデザインは変わることがあります。</p>
       <div class="feature-list">
-        <div>
+        <article>
+          <img class="phone-screen" src="assets/screens/plan.webp" width="600" height="1305" loading="lazy" alt="今の状況からゴールまでの道筋、予定が崩れたときの決めごと、今週やることを示す計画の提案画面">
           <h3>目標から計画を作る</h3>
-          <p>達成したいことを入力すると、AIが期限つきのフェーズと、各フェーズでやることを提案します。</p>
-        </div>
-        <div>
+          <p>達成したいことを入力すると、AIが期限つきのフェーズとタスクを提案します。</p>
+        </article>
+        <article>
+          <img class="phone-screen" src="assets/screens/today.webp" width="600" height="1305" loading="lazy" alt="今日のタスクを目標ごとに並べたチェックリスト">
           <h3>今日やることがわかる</h3>
-          <p>計画の中から今日取り組むことを確認し、終えたものにチェックを付けられます。</p>
-        </div>
-        <div>
+          <p>今日取り組むタスクを確認し、終えたものにチェックを付けられます。</p>
+        </article>
+        <article>
+          <img class="phone-screen" src="assets/screens/review.webp" width="600" height="1305" loading="lazy" alt="7日間取り組めていない目標を振り返りへ案内するカード">
           <h3>予定がずれたら組み直す</h3>
-          <p>進め方に迷ったらAIコーチに相談できます。今の状況に合わせて、計画を見直せます。</p>
-        </div>
+          <p>手が止まった目標を振り返り、今の状況に合わせて計画を見直せます。</p>
+        </article>
+        <article>
+          <img class="phone-screen" src="assets/screens/coach.webp" width="600" height="1305" loading="lazy" alt="タスクの進め方をAIコーチに相談している会話画面">
+          <h3>AIコーチに相談する</h3>
+          <p>タスクの進め方に迷ったら、そのタスクについてAIコーチに相談できます。</p>
+        </article>
       </div>
     </section>
 
@@ -179,7 +185,7 @@
             <dd>3か月後の簿記3級に合格する</dd>
             <dt>フェーズ</dt>
             <dd><ol><li>仕訳の基本を覚える</li><li>分野別の問題を解く</li><li>模擬試験で苦手を復習する</li></ol></dd>
-            <dt>今日やること</dt>
+            <dt>今日のタスク</dt>
             <dd><ul><li>仕訳の例題を5問解く</li><li>間違えた問題の理由を1行書く</li></ul></dd>
           </dl>
         </article>
@@ -190,7 +196,7 @@
             <dd>2か月以内に希望する職種の面接を受ける</dd>
             <dt>フェーズ</dt>
             <dd><ol><li>経験と希望条件を整理する</li><li>書類を作って応募する</li><li>面接の準備をする</li></ol></dd>
-            <dt>今日やること</dt>
+            <dt>今日のタスク</dt>
             <dd><ul><li>これまでの仕事の成果を3つ書く</li><li>求人を2件読み、必要な経験を控える</li></ul></dd>
           </dl>
         </article>
@@ -201,78 +207,81 @@
             <dd>6週間でデザインの仕事を1件受注する</dd>
             <dt>フェーズ</dt>
             <dd><ol><li>引き受ける仕事と料金を決める</li><li>見本と依頼ページを作る</li><li>募集を公開し、依頼に対応する</li></ol></dd>
-            <dt>今日やること</dt>
+            <dt>今日のタスク</dt>
             <dd><ul><li>見本にする制作物を2点選ぶ</li><li>依頼ページの紹介文を下書きする</li></ul></dd>
           </dl>
         </article>
       </div>
     </section>
 
+    <section class="home-section" id="faq" aria-labelledby="faq-title">
+      <h2 id="faq-title">よくあるご質問</h2>
+      <details>
+        <summary>無料で使える範囲は？</summary>
+        <div class="answer">
+          <p>最初の目標を登録してから14日間は、計画づくりやAIコーチとのやりとりを無料で試せます。無料期間が終わっても、計画と記録は引き続き読めます。AIを使う操作には、月ごとの回数の上限があります。</p>
+          <p>AIを使う機能を続けるには有料プランが必要です。日本では月払いが980円、年払いが9,800円です。購入時はApp Storeに表示される価格を確認してください。</p>
+        </div>
+      </details>
+      <details>
+        <summary>データはどこに保存されますか？</summary>
+        <div class="answer">
+          <p>目標や計画などのデータと、目標に添えた写真は、韓国（ソウル）のSupabaseに保存します。サーバーの実行や動作の記録にはGoogle Cloud（日本・東京ほか）を使っています。詳しくは<a href="privacy/">プライバシーポリシー</a>をご覧ください。</p>
+        </div>
+      </details>
+      <details>
+        <summary>ChatGPTやClaudeとどうつなぎますか？</summary>
+        <div class="answer">
+          <p>ChatGPTやClaudeから、Wrenpaceの目標や今日やることを確認できるようにするには、MCPで接続します。</p>
+          <p><a href="https://chatgpt.com/plugins">ChatGPT</a>ではカスタムMCPサーバーを追加し、認証にOAuthを選びます。<a href="https://claude.ai/customize/connectors">Claude</a>ではカスタムコネクタを追加し、認証に「Sign in now」または「Sign in when needed」、OAuthクライアントに「Register automatically」を選びます。どちらも接続先は<code>https://api.wrenpace.sakemin.com/mcp</code>です。会社や組織のアカウントでは、追加に管理者の権限が要ることがあります。</p>
+          <p>追加したら接続を開始します。iPhoneのWrenpaceで［設定］→［MCP］→［接続コードを出す］を開き、8桁のコードを自分で開いたブラウザの接続画面に入力して［接続を許可］を押します。</p>
+        </div>
+      </details>
+    </section>
+
     <section class="home-section support-area" id="support" aria-labelledby="support-title">
-      <h2 id="support-title">Wrenpaceサポート</h2>
-      <div class="cards">
-        <a class="card" href="terms/">利用規約</a>
-        <a class="card" href="privacy/">プライバシーポリシー</a>
-      </div>
-
-      <section class="faq" id="faq" aria-labelledby="faq-title">
-        <h3 id="faq-title">よくあるご質問</h3>
-        <div class="faq-item">
-          <h4>無料で使える範囲は？</h4>
-          <div>
-            <p>最初の目標を登録してから14日間は、計画づくりやAIコーチとのやりとりを無料で試せます。無料期間が終わっても、計画と記録は引き続き読めます。AIを使う操作には、月ごとの回数の上限があります。</p>
-            <p>AIを使う機能を続けるには有料プランが必要です。日本では月払いが980円、年払いが9,800円です。購入時はApp Storeに表示される価格を確認してください。</p>
-          </div>
+      <h2 id="support-title">サポート</h2>
+      <details>
+        <summary>サブスクリプションを解約したい</summary>
+        <div class="answer">
+          <p>iPhoneの設定アプリで［自分の名前（Appleアカウント）］→［サブスクリプション］→［Wrenpace］を開き、［サブスクリプションをキャンセルする］を選んでください。Wrenpaceの［設定］→［サブスクリプションを管理］からも開けます。期間が終わる24時間前までに解約すると、次の期間は請求されません。</p>
         </div>
-        <div class="faq-item">
-          <h4>データはどこに保存されますか？</h4>
-          <div>
-            <p>目標や計画などのデータと、目標に添えた写真は、韓国（ソウル）のSupabaseに保存します。サーバーの実行や動作の記録にはGoogle Cloud（日本・東京ほか）を使っています。詳しくは<a href="privacy/">プライバシーポリシー</a>をご覧ください。</p>
-          </div>
+      </details>
+      <details>
+        <summary>返金してほしい</summary>
+        <div class="answer">
+          <p>購入はAppleが処理しています。返金はAppleに申請してください（<a href="https://reportaproblem.apple.com/">reportaproblem.apple.com</a>）。</p>
         </div>
-        <div class="faq-item">
-          <h4>ChatGPTやClaudeとどうつなぎますか？</h4>
-          <div>
-            <p>ChatGPTやClaudeから、Wrenpaceの目標や今日やることを確認できるようにするには、MCPで接続します。</p>
-            <p><a href="https://chatgpt.com/plugins">ChatGPT</a>ではカスタムMCPサーバーを追加し、認証にOAuthを選びます。<a href="https://claude.ai/customize/connectors">Claude</a>ではカスタムコネクタを追加し、認証に「Sign in now」または「Sign in when needed」、OAuthクライアントに「Register automatically」を選びます。どちらも接続先は<code>https://api.wrenpace.sakemin.com/mcp</code>です。会社や組織のアカウントでは、追加に管理者の権限が要ることがあります。</p>
-            <p>追加したら接続を開始します。iPhoneのWrenpaceで［設定］→［MCP］→［接続コードを出す］を開き、8桁のコードを自分で開いたブラウザの接続画面に入力して［接続を許可］を押します。</p>
-          </div>
+      </details>
+      <details>
+        <summary>機種変更後に有料プランが使えない</summary>
+        <div class="answer">
+          <p>Wrenpaceの［設定］にあるプランの欄、またはプランの画面で［購入を復元］を押してください。</p>
         </div>
-        <div class="faq-item">
-          <h4>サブスクリプションを解約したい</h4>
-          <div>
-            <p>iPhoneの設定アプリで［自分の名前（Appleアカウント）］→［サブスクリプション］→［Wrenpace］を開き、［サブスクリプションをキャンセルする］を選んでください。Wrenpaceの［設定］→［サブスクリプションを管理］からも開けます。期間が終わる24時間前までに解約すると、次の期間は請求されません。</p>
-          </div>
+      </details>
+      <details>
+        <summary>アカウントを削除したい</summary>
+        <div class="answer">
+          <p>Wrenpaceの［設定］→［アカウントを削除］から削除できます。消える情報は<a href="privacy/#delete">プライバシーポリシー</a>に書いています。アカウントを削除してもサブスクリプションは止まらないので、先に解約してください。</p>
         </div>
-        <div class="faq-item">
-          <h4>返金してほしい</h4>
-          <div>
-            <p>購入はAppleが処理しています。返金はAppleに申請してください（<a href="https://reportaproblem.apple.com/">reportaproblem.apple.com</a>）。</p>
-          </div>
+      </details>
+      <details>
+        <summary>お問い合わせ</summary>
+        <div class="answer">
+          <p>不具合やご意見、個人情報の開示や削除のご依頼は、次のアドレスへメールを送ってください。返信まで数日かかることがあります。</p>
+          <p><a href="mailto:sakemi.engineer@sakemin.com">sakemi.engineer@sakemin.com</a></p>
         </div>
-        <div class="faq-item">
-          <h4>機種変更後に有料プランが使えない</h4>
-          <div>
-            <p>Wrenpaceの［設定］にあるプランの欄、またはプランの画面で［購入を復元］を押してください。</p>
-          </div>
-        </div>
-        <div class="faq-item">
-          <h4>アカウントを削除したい</h4>
-          <div>
-            <p>Wrenpaceの［設定］→［アカウントを削除］から削除できます。消える情報は<a href="privacy/#delete">プライバシーポリシー</a>に書いています。アカウントを削除してもサブスクリプションは止まらないので、先に解約してください。</p>
-          </div>
-        </div>
-      </section>
-
-      <section class="contact" aria-labelledby="contact-title">
-        <h3 id="contact-title">お問い合わせ</h3>
-        <p>不具合やご意見、個人情報の開示や削除のご依頼は、次のアドレスへメールを送ってください。返信まで数日かかることがあります。</p>
-        <p><a href="mailto:sakemi.engineer@sakemin.com">sakemi.engineer@sakemin.com</a></p>
-      </section>
+      </details>
     </section>
   </main>
 
-  <footer>© 2026酒見宙志</footer>
+  <footer>
+    <nav aria-label="規約とポリシー">
+      <a href="terms/">利用規約</a>
+      <a href="privacy/">プライバシーポリシー</a>
+    </nav>
+    <span>© 2026酒見宙志</span>
+  </footer>
 </div>
 </body>
 </html>
