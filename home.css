@@ -45,3 +45,4 @@
   .story-copy { padding: 0; }
   .story-view { padding-inline: clamp(14px,6vw,46px); }
 }
+.story-view figcaption a { display: inline-block; margin-inline-start: .45em; padding: 4px 6px; color: #87320c; }
