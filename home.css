@@ -21,7 +21,7 @@
 }
 @media (max-width: 360px) { .home .masthead nav { gap: 2px 11px; font-size: .79rem; } }
 
-.keep-phrase { white-space: nowrap; }
+.keep-phrase { display: inline-block; max-inline-size: 100%; line-break: strict; }
 .story { border-top: 1px solid var(--rule); padding: clamp(32px,7vw,82px) 0 34px; }
 .story-header { max-width: 38rem; margin: 0 auto clamp(24px,5vw,54px); text-align: center; }
 .story-header h2 { display: block; font-size: clamp(1.5rem,3.2vw,2.3rem); font-weight: 500; }
